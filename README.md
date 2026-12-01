@@ -4,7 +4,7 @@
 
 ![Price](https://img.shields.io/badge/price-%2419%20(on%20sale)-ff5722) ![Platform](https://img.shields.io/badge/platform-Blogger-f57d00?logo=blogger&logoColor=white) ![Languages](https://img.shields.io/badge/languages-English%20%7C%20Arabic%20(RTL)-blue) ![PageSpeed](https://img.shields.io/badge/PageSpeed%20(mobile)-99--100-0cce6b) ![TBT](https://img.shields.io/badge/TBT-0-0cce6b) ![CLS](https://img.shields.io/badge/CLS-0-0cce6b)
 
-### [Live demo (English)](https://centum-en.blogspot.com/) | [Live demo (Arabic)](https://centumtemplate.blogspot.com/) | [Buy: English $19](https://payhip.com/b/XuNBp) | [Buy: Arabic](https://payhip.com/b/jZEOJ)
+### [Official site](https://centum-template.vercel.app) | [Live demo (English)](https://centum-en.blogspot.com/) | [Live demo (Arabic)](https://centumtemplate.blogspot.com/) | [Buy: English $19](https://payhip.com/b/XuNBp) | [Buy: Arabic](https://payhip.com/b/jZEOJ)
 
 ![Centum demo home page, dark mode](assets/centum-demo-home.png)
 
@@ -39,7 +39,7 @@ Slow, heavy Blogger themes cost you readers and rankings. Centum is built the ot
 - Arabic: [payhip.com/b/jZEOJ](https://payhip.com/b/jZEOJ). One purchase covers both languages, so you do not need both.
 - One license covers one Blogger blog. Setup steps come in the zip.
 
-### [Live demo](https://centum-en.blogspot.com/) | [Buy Centum](https://payhip.com/b/XuNBp)
+### [Official site](https://centum-template.vercel.app) | [Live demo](https://centum-en.blogspot.com/) | [Buy Centum](https://payhip.com/b/XuNBp)
 
 ---
 
